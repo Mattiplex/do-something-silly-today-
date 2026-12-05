@@ -1,0 +1,81 @@
+.BCG {
+background-color:bisque;
+overflow:scroll;
+}
+
+.topbar {
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:row;
+background-color:cadetblue;
+font-size: 4.5vw;
+
+} 
+
+.txt {
+text-align:center;
+font-weight:bold;
+}
+
+section {
+position:relative;
+display:flex;
+justify-content:center;
+width:100%;
+height:100vh;
+background-color:blue;
+overflow:hidden;
+padding:40px 0px 0px 0px;
+}
+section .text {
+position:relative;
+color:#fff;
+font-size:2.5vw;
+margin:20px;
+max-width:800px;
+user-select:none;
+}
+section .text span {
+position:relative;
+display: inline-block;
+cursor: pointer;
+}
+section .text span.active {
+animation: smoke 2s linear forwards;
+transform-origin: bottom;
+}
+
+.show {
+animation: show-letters .5s linear forwards;
+}
+
+@keyframes show-letters {
+0% {
+    opacity:0;
+    transform: rotate(0deg) scale(1);
+}
+50% {
+    opacity:0.5;
+    transform:rotate(45deg) scale(1.1);
+}
+100% {
+    opacity:1;
+    transform:rotate(0deg) scale(1);
+}
+}
+
+@keyframes smoke {
+0% { 
+    opacity:1;
+    filter:blur(0);
+    transform: translateX(0) translateY(0) rotate(0deg) scale(1);
+}
+
+100% {
+    opacity:0;
+    filter:blur(20px);
+    transform: translateX(300px) translateY(-300px) rotate(720deg) scale(4);
+}
+}
+
