@@ -104,7 +104,7 @@ function finishSpin() {
     wheelContent.replaceChildren(
     createWheelItem(selectedChallenge)
     );
-result.textContent="your challenge have been selected!";
+result.textContent="ho ho what did you get ?";
 spinButton.disabled = false;
 isSpinning = false;
 }
