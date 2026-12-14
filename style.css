@@ -206,6 +206,33 @@ font-size:15px;
 .wheel {
 width:320px;
 }
+
+.hackclub {
+position: absolute;
+top:0px; 
+left:0px;
+margin-top:145px;
+margin-left:-90px;
+border: 0; 
+width: 10vw;
+height:10vw; 
+z-index: 999; 
+}
+
+.github {
+position:absolute;
+top:0px;
+right:0px;
+border:0;
+width:130vw;
+height:130vw;
+z-index:999;
+}
+
+.hacklink {
+width:3vw;
+background-color:purple;
+}
 }
        
 .copywindow {
@@ -234,4 +261,22 @@ font-family: cupcake;
 border-radius:5px;
 border:none;
 box-shadow:0 4px 0 #b38f20;
+}
+
+.hackclub {
+position: absolute;
+top: 0; 
+left: 10px;
+border: 0; 
+width: 256px; 
+z-index: 999; 
+}
+
+.github {
+position:absolute;
+top:120px;
+right:0px;
+border:0;
+width:240px;
+z-index:999;
 }
