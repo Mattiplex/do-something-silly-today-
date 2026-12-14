@@ -11,3 +11,6 @@ W3 school @media tutorial
 
 # AI USAGE NOTICE:
 yes AI is use for this project,the scroll wheel javascript is alter with AI to make it more smoother.
+
+## what have i learn ?   
+well it's mostly front end stuff, especially the @media part, now i can try and make my other projects android friendly too.
