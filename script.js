@@ -119,3 +119,12 @@ finishSpin();}
 
 setTimeout(finishSpin,spinDuration + 150);
 }
+
+const myInp = document.getElementById("myInp");
+const copyBtn = document.getElementById("copyBtn");
+
+copyBtn.onclick = function() {
+myInp.select();
+
+document.execComman("copy");
+}

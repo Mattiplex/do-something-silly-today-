@@ -15,6 +15,9 @@ align-items:center;
 justify-content:center;
 flex-direction:row;
 font-size: 4vw;
+background-color: #ffdc60;
+border-radius:30px;
+border:2px white;
 
 } 
 
@@ -31,7 +34,7 @@ justify-content:center;
 width:100%;
 height:50vh;
 overflow:hidden;
-padding:40px 0px 0px 0px;
+padding:0px 0px 0px 0px;
 }
 section .text {
 position:relative;
@@ -205,3 +208,30 @@ width:420px;
 }
 }
        
+.copywindow {
+display: flex;
+justify-content: center;
+padding:20px;
+align-items: center;
+flex-direction: column;
+}
+
+#myInp {
+width:320px;
+background-color:#ffcc33;
+color: black;
+font-family: cupcake;
+border-radius:5px;
+border:none;
+box-shadow:0 4px 0 #b38f20;
+}
+
+#copyBtn {
+background-color:#ffcc33;
+margin-top:5px;
+color: black;
+font-family: cupcake;
+border-radius:5px;
+border:none;
+box-shadow:0 4px 0 #b38f20;
+}
