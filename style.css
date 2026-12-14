@@ -211,7 +211,7 @@ width:320px;
 position: absolute;
 top:0px; 
 left:0px;
-margin-top:145px;
+margin-top:155px;
 margin-left:-90px;
 border: 0; 
 width: 10vw;
@@ -221,18 +221,16 @@ z-index: 999;
 
 .github {
 position:absolute;
-top:0px;
-right:0px;
 border:0;
-width:130vw;
-height:130vw;
+max-width:200px;
+max-height:200px;
+width:120px;
+height:120px;
+margin-top:10px;
+margin-right:-90px;
 z-index:999;
 }
 
-.hacklink {
-width:3vw;
-background-color:purple;
-}
 }
        
 .copywindow {
