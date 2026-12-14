@@ -1,3 +1,9 @@
+@font-face {
+font-family:'cupcake';
+src: url(https://dl.dropbox.com/s/dayh8onbivwmqq7/Cherry%20Cupcake%20Personal%20Use.ttf);
+ 
+}
+
 .BCG {
 background-color:bisque;
 overflow:scroll;
@@ -8,14 +14,14 @@ display:flex;
 align-items:center;
 justify-content:center;
 flex-direction:row;
-background-color:cadetblue;
-font-size: 4.5vw;
+font-size: 4vw;
 
 } 
 
 .txt {
 text-align:center;
 font-weight:bold;
+font-family: cupcake;
 }
 
 section {
@@ -23,15 +29,15 @@ position:relative;
 display:flex;
 justify-content:center;
 width:100%;
-height:100vh;
-background-color:blue;
+height:50vh;
 overflow:hidden;
 padding:40px 0px 0px 0px;
 }
 section .text {
 position:relative;
-color:#fff;
-font-size:2.5vw;
+font-family: cupcake;
+color:black;
+font-size:2vw;
 margin:20px;
 max-width:800px;
 user-select:none;
@@ -79,3 +85,108 @@ animation: show-letters .5s linear forwards;
 }
 }
 
+* {
+box-sizing: border-box;
+}
+
+.slot {
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:20px;
+padding:30px;
+background:linear-gradient(45deg,grey,lightgray);
+border:2px solid rgba(255,255,255,0.5);
+border-radius:8px;
+box-shadow:-2px 2px 8px rgba(0,0,0,0.3);
+}
+
+.wheel {
+position: relative;
+align-items: center;
+justify-content: center;
+width:420px;
+height:100px;
+overflow:hidden;
+border:2px solid rgba(0,0,0,0.3);
+border-radius:6px;
+background:white;
+box-shadow:inset 0 0 10px rgba(0,0,0,0.3);   
+}
+
+.wheel-content {
+position: absolute;
+top: 0;
+left: 0;
+display: flex;  
+flex-direction:column;
+width:100%;
+will-change:transform;  
+}
+
+.wheel-item {
+flex:0 0 100px;
+width: 100%;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:10px;
+text-align:center;
+font-size:15px;
+font-weight:bold;
+color:black;
+font-family: cupcake;
+}
+
+.wheel::after {
+content:"";
+position: absolute;
+inset: 0;
+pointer-events: none;
+background: linear-gradient(
+to bottom,
+rgba(0,0,0,0.3),
+transparent 25%,
+transparent 75%,
+rgba(0,0,0,0.3)
+);
+box-shadow: inset 0 0 8px rgba(0,0,0,0.25);
+}
+
+#spinButton {
+padding:12px 40px;
+border:none;
+border-radius:5px;
+background:#ffcc33;
+color:black;
+font-family: cupcake;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+box-shadow:0 4px 0 #b38f20;
+transition: background 150ms , transform 150ms;
+}
+
+#spinButton:hover {
+background:#ffdc60;
+}
+
+#spinbutton:active {
+transform:translateY(3px);
+box-shadow:0 1px 0 #b38f20;
+}
+
+#spinButton:disabled {
+opacity: 0.5;
+cursor: not-allowed;
+}
+
+#result {
+max-width: 320px;
+min-height:40px;
+text-align:center;
+font-size: 15px;
+color:black;
+font-family: cupcake;   
+}
+       
