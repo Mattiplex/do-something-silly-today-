@@ -208,6 +208,7 @@ width:320px;
 }
 
 .hackclub {
+display:none;
 position: absolute;
 top:0px; 
 left:0px;
@@ -220,6 +221,7 @@ z-index: 999;
 }
 
 .github {
+display:none;
 position:absolute;
 border:0;
 max-width:200px;
